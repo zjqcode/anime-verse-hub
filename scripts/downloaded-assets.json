@@ -1,0 +1,290 @@
+{
+  "onepiece": {
+    "key": "onepiece",
+    "title": "海贼王",
+    "malId": 21,
+    "banner": {
+      "path": "/images/anime/banner-onepiece.jpg",
+      "bytes": 357643
+    },
+    "poster": {
+      "path": "/images/anime/poster-onepiece.jpg",
+      "bytes": 157696
+    },
+    "character": {
+      "path": "/images/anime/char-onepiece.jpg",
+      "bytes": 183568
+    },
+    "characterName": "Luffy Monkey",
+    "character2": {
+      "path": "/images/anime/char2-onepiece.jpg",
+      "bytes": 136379
+    },
+    "character2Name": "Zoro Roronoa",
+    "coverColor": "#e49335"
+  },
+  "naruto": {
+    "key": "naruto",
+    "title": "火影忍者",
+    "malId": 1735,
+    "banner": {
+      "path": "/images/anime/banner-naruto.jpg",
+      "bytes": 69904
+    },
+    "poster": {
+      "path": "/images/anime/poster-naruto.jpg",
+      "bytes": 552378
+    },
+    "character": {
+      "path": "/images/anime/char-naruto.jpg",
+      "bytes": 141833
+    },
+    "characterName": "Naruto Uzumaki",
+    "character2": {
+      "path": "/images/anime/char2-naruto.jpg",
+      "bytes": 98174
+    },
+    "character2Name": "Kakashi Hatake",
+    "coverColor": "#e4865d"
+  },
+  "jjk": {
+    "key": "jjk",
+    "title": "咒术回战",
+    "malId": 40748,
+    "banner": {
+      "path": "/images/anime/banner-jjk.jpg",
+      "bytes": 247128
+    },
+    "poster": {
+      "path": "/images/anime/poster-jjk.jpg",
+      "bytes": 144853
+    },
+    "character": {
+      "path": "/images/anime/char-jjk.jpg",
+      "bytes": 150198
+    },
+    "characterName": "Satoru Gojou",
+    "character2": {
+      "path": "/images/anime/char2-jjk.jpg",
+      "bytes": 144480
+    },
+    "character2Name": "Yuuji Itadori",
+    "coverColor": "#e45d5d"
+  },
+  "frieren": {
+    "key": "frieren",
+    "title": "葬送的芙莉莲",
+    "malId": 52991,
+    "banner": {
+      "path": "/images/anime/banner-frieren.jpg",
+      "bytes": 174631
+    },
+    "poster": {
+      "path": "/images/anime/poster-frieren.jpg",
+      "bytes": 136267
+    },
+    "character": {
+      "path": "/images/anime/char-frieren.jpg",
+      "bytes": 135859
+    },
+    "characterName": "Frieren",
+    "character2": {
+      "path": "/images/anime/char2-frieren.jpg",
+      "bytes": 115317
+    },
+    "character2Name": "Fern",
+    "coverColor": "#bbf1a1"
+  },
+  "bocchi": {
+    "key": "bocchi",
+    "title": "孤独摇滚！",
+    "malId": 47917,
+    "banner": {
+      "path": "/images/anime/banner-bocchi.jpg",
+      "bytes": 221999
+    },
+    "poster": {
+      "path": "/images/anime/poster-bocchi.jpg",
+      "bytes": 543866
+    },
+    "character": {
+      "path": "/images/anime/char-bocchi.jpg",
+      "bytes": 123318
+    },
+    "characterName": "Hitori Gotou",
+    "character2": {
+      "path": "/images/anime/char2-bocchi.jpg",
+      "bytes": 120039
+    },
+    "character2Name": "Nijika Ijichi",
+    "coverColor": "#e4bb50"
+  },
+  "demonslayer": {
+    "key": "demonslayer",
+    "title": "鬼灭之刃",
+    "malId": 38000,
+    "banner": {
+      "path": "/images/anime/banner-demonslayer.jpg",
+      "bytes": 362165
+    },
+    "poster": {
+      "path": "/images/anime/poster-demonslayer.jpg",
+      "bytes": 69697
+    },
+    "character": {
+      "path": "/images/anime/char-demonslayer.jpg",
+      "bytes": 128827
+    },
+    "characterName": "Tanjirou Kamado",
+    "character2": {
+      "path": "/images/anime/char2-demonslayer.jpg",
+      "bytes": 132410
+    },
+    "character2Name": "Nezuko Kamado",
+    "coverColor": "#f1c9ae"
+  },
+  "aot": {
+    "key": "aot",
+    "title": "进击的巨人",
+    "malId": 16498,
+    "banner": {
+      "path": "/images/anime/banner-aot.jpg",
+      "bytes": 167942
+    },
+    "poster": {
+      "path": "/images/anime/poster-aot.jpg",
+      "bytes": 83333
+    },
+    "character": {
+      "path": "/images/anime/char-aot.jpg",
+      "bytes": 125011
+    },
+    "characterName": "Levi",
+    "character2": {
+      "path": "/images/anime/char2-aot.jpg",
+      "bytes": 25995
+    },
+    "character2Name": "Eren Yeager",
+    "coverColor": "#f1a143"
+  },
+  "eva": {
+    "key": "eva",
+    "title": "新世纪福音战士",
+    "malId": 30,
+    "banner": {
+      "path": "/images/anime/banner-eva.jpg",
+      "bytes": 123479
+    },
+    "poster": {
+      "path": "/images/anime/poster-eva.jpg",
+      "bytes": 95635
+    },
+    "character": {
+      "path": "/images/anime/char-eva.jpg",
+      "bytes": 120839
+    },
+    "characterName": "Asuka Langley Souryuu",
+    "character2": {
+      "path": "/images/anime/char2-eva.jpg",
+      "bytes": 25518
+    },
+    "character2Name": "Rei Ayanami",
+    "coverColor": "#f17843"
+  },
+  "chainsaw": {
+    "key": "chainsaw",
+    "title": "链锯人",
+    "malId": 44511,
+    "banner": {
+      "path": "/images/anime/banner-chainsaw.jpg",
+      "bytes": 209406
+    },
+    "poster": {
+      "path": "/images/anime/poster-chainsaw.jpg",
+      "bytes": 550035
+    },
+    "character": {
+      "path": "/images/anime/char-chainsaw.jpg",
+      "bytes": 174499
+    },
+    "characterName": "Denji",
+    "character2": {
+      "path": "/images/anime/char2-chainsaw.jpg",
+      "bytes": 150525
+    },
+    "character2Name": "Makima",
+    "coverColor": "#6b1a1a"
+  },
+  "haikyuu": {
+    "key": "haikyuu",
+    "title": "排球少年!!",
+    "malId": 20583,
+    "banner": {
+      "path": "/images/anime/banner-haikyuu.jpg",
+      "bytes": 158100
+    },
+    "poster": {
+      "path": "/images/anime/poster-haikyuu.jpg",
+      "bytes": 591753
+    },
+    "character": {
+      "path": "/images/anime/char-haikyuu.jpg",
+      "bytes": 143304
+    },
+    "characterName": "Shouyou Hinata",
+    "character2": {
+      "path": "/images/anime/char2-haikyuu.jpg",
+      "bytes": 165660
+    },
+    "character2Name": "Tobio Kageyama",
+    "coverColor": "#e48635"
+  },
+  "spyxfamily": {
+    "key": "spyxfamily",
+    "title": "间谍过家家",
+    "malId": 50265,
+    "banner": {
+      "path": "/images/anime/banner-spyxfamily.jpg",
+      "bytes": 121182
+    },
+    "poster": {
+      "path": "/images/anime/poster-spyxfamily.jpg",
+      "bytes": 109227
+    },
+    "character": {
+      "path": "/images/anime/char-spyxfamily.jpg",
+      "bytes": 122124
+    },
+    "characterName": "Anya Forger",
+    "character2": {
+      "path": "/images/anime/char2-spyxfamily.jpg",
+      "bytes": 113068
+    },
+    "character2Name": "Yor Forger",
+    "coverColor": "#c9f1f1"
+  },
+  "gintama": {
+    "key": "gintama",
+    "title": "银魂",
+    "malId": 918,
+    "banner": {
+      "path": "/images/anime/banner-gintama.jpg",
+      "bytes": 161110
+    },
+    "poster": {
+      "path": "/images/anime/poster-gintama.jpg",
+      "bytes": 150829
+    },
+    "character": {
+      "path": "/images/anime/char-gintama.jpg",
+      "bytes": 130894
+    },
+    "characterName": "Gintoki Sakata",
+    "character2": {
+      "path": "/images/anime/char2-gintama.jpg",
+      "bytes": 103229
+    },
+    "character2Name": "Kagura",
+    "coverColor": "#f1865d"
+  }
+}
